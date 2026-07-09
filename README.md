@@ -1,6 +1,6 @@
 # Hello, I'm Silvester
 
-I am a recent graduate in Computer Science (Major Cyber Security) with a profound interest in technology and a dedication to solving complex problems.
+I am a Cyber Security professional, graduated with a degree in Computer Science (Major Cyber Security) and have a profound interest in technology and a dedication to solving complex problems.
 
 ## Objective
 
