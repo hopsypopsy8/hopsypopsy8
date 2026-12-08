@@ -45,9 +45,33 @@ More to come soon! (this is just a start as i write out everything i've done)
     <img src="https://img.shields.io/badge/-Cloudflare-F38020?&style=for-the-badge&logo=Cloudflare&logoColor=white" />
 </div>
 
+### Security
+<div>
+    <img src="https://img.shields.io/badge/-Kali%20Linux-557C94?&style=for-the-badge&logo=kalilinux&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=splunk&logoColor=white" />
+</div>
+
 ### Cloud
 <div>
     <img src="https://img.shields.io/badge/-Nextcloud-0082C9?&style=for-the-badge&logo=Nextcloud&logoColor=white" />
+</div>
+
+### AI & Development
+<div>
+    <img src="https://img.shields.io/badge/-Claude-D97757?&style=for-the-badge&logo=claude&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Ollama-000000?&style=for-the-badge&logo=ollama&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Python-3776AB?&style=for-the-badge&logo=python&logoColor=white" />
+    <img src="https://img.shields.io/badge/-TypeScript-3178C6?&style=for-the-badge&logo=typescript&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Next.js-000000?&style=for-the-badge&logo=nextdotjs&logoColor=white" />
+    <img src="https://img.shields.io/badge/-SQLite-003B57?&style=for-the-badge&logo=sqlite&logoColor=white" />
+    <img src="https://img.shields.io/badge/-PostHog-1D4AFF?&style=for-the-badge&logo=posthog&logoColor=white" />
+</div>
+
+### Content & Productivity
+<div>
+    <img src="https://img.shields.io/badge/-Higgsfield-111111?&style=for-the-badge" />
+    <img src="https://img.shields.io/badge/-Trello-0052CC?&style=for-the-badge&logo=trello&logoColor=white" />
+    <img src="https://img.shields.io/badge/-YouTube-FF0000?&style=for-the-badge&logo=youtube&logoColor=white" />
 </div>
 
 ## Certifications
