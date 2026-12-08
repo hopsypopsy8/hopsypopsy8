@@ -2,6 +2,8 @@
 
 I am a Cyber Security professional, graduated with a degree in Computer Science (Major Cyber Security) and have a profound interest in technology and a dedication to solving complex problems.
 
+I also run <a href="https://hopsysv.com">Hopsy SV</a>, an AI consultancy in Queensland, helping businesses use AI where it actually saves them time.
+
 ## Objective
 
 My journey in computer science led me to develop a passion for cybersecurity, and I’m currently expanding on my knowledge learnt at university in both offensive and defensive security. I am eager to transition into the cybersecurity field, and further develop my skills.
